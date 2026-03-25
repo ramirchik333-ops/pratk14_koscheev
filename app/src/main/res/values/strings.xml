@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Prakt14</string>
+    <string name="addBud">Добавить будильник</string>
+    <string name="pon">Понедельник</string>
+    <string name="vtor">Вторник</string>
+    <string name="sr">Среда</string>
+    <string name="chet">Четверг</string>
+    <string name="pyat">Пятница</string>
+    <string name="sub">Суббота</string>
+    <string name="vos">Воскресенье</string>
+    <string name="bud">Создать будильник</string>
+    <string name="retur">Повторять каждый</string>
+    <string name="time1">16:30</string>
+    <string name="date1">25.03.2026</string>
+    <string name="asd">Изменить задачу</string>
+    <string name ="sa">Заголовок задачи</string>
+    <string name="s">Удалить задачу</string>
+</resources>
